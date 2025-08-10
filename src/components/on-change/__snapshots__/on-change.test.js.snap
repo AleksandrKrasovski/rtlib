@@ -1,0 +1,8 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`sets the value to the upper version of the value 1`] = `
+<input
+  id="upper"
+  value="STUFF"
+/>
+`;

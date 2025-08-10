@@ -1,0 +1,2 @@
+* `https://testing-library.com/docs/example-codesandbox/`
+  * `https://codesandbox.io/p/sandbox/github/kentcdodds/react-testing-library-examples/tree/main/?embed=1&file=%2Fsrc%2F__tests__%2Fon-change.js`

@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`4 .getByPlaceholderText(/input value/i) 1`] = `
+<input
+  placeholder="input value..."
+  type="text"
+  value=""
+/>
+`;
+
+exports[`5 .getByRole('button') 1`] = `
+<button
+  data-testid="toggle-btn"
+>
+  click me
+</button>
+`;
+
+exports[`6 async useEffect 1`] = `
+<div>
+  DATA
+</div>
+`;
