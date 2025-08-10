@@ -416,5 +416,9 @@
         </body>
   ```
 
-### Test `11`
+### Test `11` with Router
 
+* `npm install react-router-dom@6.2.1`
+* `stop` this learning on `00:58:40`
+  * `e2e` starts from `01:25:00`
+* go back to `0_Ulbi_TV_twenty5last` learning
